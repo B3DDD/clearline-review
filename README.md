@@ -87,4 +87,6 @@ clearline-review/
 
 ## 作者
 
-【待填：你的昵称 / 主页】
+**B3DDD** · GitHub：<https://github.com/B3DDD>
+
+> 如果这个仓库对你有用，欢迎 Star / 提 Issue 交流。样本全部是虚构数据，不构成任何报关、法律或商业建议。
